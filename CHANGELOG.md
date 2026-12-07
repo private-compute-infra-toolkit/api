@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## 0.13.0 (2026-12-07)
+
+
+### Features
+
+* **krs:** Add SecretStoreService API to pcit/api
+
+
+### Documentation
+
+* **krs:** Document AAD and expiration validation
+
 ## 0.12.0 (2026-12-03)
 
 
