@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## 0.14.0 (2026-12-10)
+
+
+### Features
+
+* **tca:** Add AwsAttestationUserData proto
+* **tca:** Add AwsReferenceValues to policy v2
+
 ## 0.13.0 (2026-12-07)
 
 
