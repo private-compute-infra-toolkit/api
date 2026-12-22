@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## 0.15.0 (2026-12-22)
+
+
+### Features
+
+* **krs:** require tca_root_certificate in TcaCertificateMatcher
+* **krs:** use tca_signature in key endorsement
+
+
+### Documentation
+
+* **pes:** Document x509_certificate verification
+
 ## 0.14.0 (2026-12-10)
 
 
